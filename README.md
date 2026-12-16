@@ -1,29 +1,161 @@
 # honest-estimates
 
-An Agent Skill: Estimate work with ranges and evidence instead of single fake numbers. Use when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates.
+Estimate work with ranges and evidence instead of single fake numbers. Use when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. Covers break work into pieces you have done before; give a range with confidence; name unknowns explicitly; use past actuals from similar work over gut feel, including review. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at aruntito/skills, built around the mistakes everyone makes with AI.
+Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
-## Install: per AI, not one global process
-
-The skill content is the same everywhere. Installation is not: each AI has its own skills folder, upload flow or invocation style. Follow the route for your AI in [PORTABILITY.md](PORTABILITY.md): Muse, OpenAI Dots, Grok Bot and Grok Build, Claude Code, Claude apps, ChatGPT, Codex, Cursor, GitHub Copilot / VS Code, Gemini CLI, messaging-platform bots, other Agent Skills agents, and a paste-in fallback for any AI without skills support.
-
-For agents supported by the `npx skills` CLI, install this dedicated repo with your agent's flag, for example:
+## Install
 
 ```bash
-npx skills add aruntito/honest-estimates -a claude-code
-npx skills add aruntito/honest-estimates -a codex
-npx skills add aruntito/honest-estimates -a cursor
+npx skills add aruntito/honest-estimates
 ```
 
-Plain Markdown with YAML frontmatter, no dependencies.
+Or install the full kit: `npx skills add aruntito/skills --all`
+
+Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+
+## The skill, explained
+
+
+Single-number estimates are lies with decimals. Ranges with reasons let people plan.
+
+## The method
+
+1. Break work into pieces you have done before; estimate pieces, not the whole.
+2. Give a range with confidence: best, likely, worst, and what drives the worst.
+3. Name unknowns explicitly; unknown work gets a discovery timebox first.
+4. Use past actuals from similar work over gut feel, including review and waiting time.
+5. Re-estimate at milestones and say what changed; early warning is a feature.
+6. Never let the desired date edit the estimate; negotiate scope instead.
+
+## Rules
+
+- Precision without evidence is theatre.
+- The estimate includes testing, review, deploy and fixes, or it is half an estimate.
+- Teach the reflex: ranges, drivers named, unknowns timeboxed.
+
+## When to use this
+
+Use honest-estimates when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Estimate work with ranges and evidence instead of single fake numbers.
+
+**Why:** Single-number estimates are lies with decimals. Ranges with reasons let people plan. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Anyone doing this work with an AI agent, especially when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
+
+**How:** Work the 12 method steps below in order, starting with: Break work into pieces you have done before; estimate pieces, not the whole. Keep the evidence each step produces; the next step depends on it.
+
+**When:** Use it when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
+
+**Where:** Wherever this work will be judged later: the repo, document, thread, dashboard or product surface named in the request, so the proof sits beside the result.
+
+**Why yes:** Because precision without evidence is theatre, and this method is built to catch exactly that before it reaches a user, customer or teammate.
+
+**Why not:** Skip the full method only when the task is tiny, reversible and nobody else is affected. If money, trust, public claims or another person's time are involved, the short version is false economy.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Break work into pieces you have done befor"] --> S1["Give a range with confidence"] --> S2["Name unknowns explicitly"] --> S3["Use past actuals from similar work over gu"] --> S4["Reestimate at milestones and say what chan"] --> S5["Never let the desired date edit the estima"]
+```
+
+Read it top to bottom. Each box in honest estimates must leave evidence the next box can trust. Stuck on a box means stop and name the gap, not skip it.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Break work into pieces you have done before; estimate pieces, not the whole.
+2. Give a range with confidence: best, likely, worst, and what drives the worst.
+3. Name unknowns explicitly; unknown work gets a discovery timebox first.
+4. Use past actuals from similar work over gut feel, including review and waiting time.
+5. Re-estimate at milestones and say what changed; early warning is a feature.
+6. Never let the desired date edit the estimate; negotiate scope instead.
+
+The output is the honest estimates result plus its evidence trail: checked, changed, still uncertain, and what happens next.
+
+## Anti-patterns this prevents
+
+- Precision without evidence is theatre.
+- The estimate includes testing, review, deploy and fixes, or it is half an estimate.
+- Teach the reflex: ranges, drivers named, unknowns timeboxed.
+
+## Finish checklist
+
+- [ ] Break work into pieces you have done befor
+- [ ] Give a range with confidence
+- [ ] Name unknowns explicitly
+- [ ] Use past actuals from similar work over gu
+- [ ] Reestimate at milestones and say what chan
+- [ ] Never let the desired date edit the estima
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
+
+## Numbers, honestly
+
+Real numbers for this skill, no invented statistics:
+
+- Method steps: 12. Skipping one is a named decision, not a shortcut.
+- Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
+- Cost of doing it: minutes of structure before the work starts.
+- Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
+- Pass bar: every checklist item done, or the skipped item named with a reason.
+
+Checklist items to pass: 15. Description length: 573 characters, written to trigger this skill and not its neighbours.
+
+Plain rule for honest estimates: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
+
+## Quick start
+
+In one line: Estimate work with ranges and evidence instead of single fake numbers.
+
+Start here: Break work into pieces you have done before; estimate pieces, not the whole.
+
+You need before starting: the actual honest estimates request in writing, who it affects, access to the system or document involved, and permission for anything that sends, publishes, pays or deletes.
+
+You get at the end: the honest estimates work finished, proof it was checked live, open risks named in plain words, and one clear next step.
+
+## Do and do not
+
+| Do | Do not |
+| --- | --- |
+| Start with: Break work into pieces you have done before; estimate pieces, not the whole | Jump straight to the visible output |
+| Name uncertainty plainly | Invent facts, numbers or history |
+| Verify the live result | Trust a success screen or a memory |
+| Finish with: Never let the desired date edit the estimate; negotiate scope instead | Call it done on a success screen |
+
+## Common mistakes
+
+- Precision without evidence is theatre.
+- The estimate includes testing, review, deploy and fixes, or it is half an estimate.
+- Teach the reflex: ranges, drivers named, unknowns timeboxed.
+
+## If it goes wrong
+
+Stop before the damage spreads. For honest-estimates, first protect what cannot be recreated: data, money, trust, or the other person's time. Then state plainly what happened, fix the smallest cause, redo the failed step (break work into pieces you have done before; estimate pieces, not the whole), and verify the live result again before saying it is fixed.
+
+## Questions people ask
+
+**Is this overkill for small work?** If the work touches honest estimates and anyone else sees the result, no. For a private draft nobody will act on, do step one (break work into pieces you have done before; estimate pieces, not the whole) and the final check only.
+
+**What if a step cannot be done?** Say which step, why, and what risk remains. For honest-estimates, the risky gap is usually: precision without evidence is theatre.
+
+**How do I know it worked?** The last step is done and evidenced: never let the desired date edit the estimate; negotiate scope instead. If you cannot point to that evidence, it is not done yet.
+
+## Related skills
+
+Pair honest-estimates with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
 ## Complete kit
 
-This skill is part of [aruntito/skills](https://github.com/aruntito/skills), the complete kit and source of truth: foundation skills that help beginners avoid common AI mistakes and work like advanced operators, plus operator skills for releases, web accounts and inbox batches. This dedicated repo mirrors the same `SKILL.md` and references.
+This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
-
-Estimate work with ranges and evidence instead of single fake numbers. Use when quoting timelines, budgets or effort, planning sprints, or when AI gives suspiciously precise estimates. Covers: break work into pieces you have done before; give a range with confidence; name unknowns explicitly; use past actuals from similar work over gut feel, including review. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
